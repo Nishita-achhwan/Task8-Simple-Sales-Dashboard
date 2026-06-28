@@ -1,0 +1,7 @@
+1. USA generated the highest sales revenue.
+
+2. Classic Cars was the top-performing product line.
+
+3. Monthly sales fluctuated throughout the year with several peak sales periods.
+
+4. The dashboard allows users to filter data dynamically by country for better analysis.
